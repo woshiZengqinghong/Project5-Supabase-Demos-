@@ -1,0 +1,172 @@
+.leaderboard {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  min-width: 400px;
+  max-width: 600px;
+}
+
+.leaderboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.leaderboard-header h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 1.5rem;
+}
+
+.refresh-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.refresh-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: rotate(180deg);
+}
+
+.my-rank-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.my-rank-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.my-rank-label {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+}
+
+.my-rank-position {
+  color: #ffd93d;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.my-rank-score {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-left: auto;
+}
+
+.leaderboard-content {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.leaderboard-loading,
+.leaderboard-empty {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+  padding: 2rem;
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.leaderboard-table thead {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.leaderboard-table th {
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+}
+
+.leaderboard-table th:first-child {
+  width: 80px;
+  text-align: center;
+}
+
+.leaderboard-table tbody tr {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  transition: background 0.2s;
+}
+
+.leaderboard-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.leaderboard-table tbody tr.my-entry {
+  background: rgba(102, 126, 234, 0.2);
+}
+
+.leaderboard-table td {
+  color: #fff;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+}
+
+.rank-cell {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.username-cell {
+  font-weight: 500;
+}
+
+.score-cell {
+  font-weight: bold;
+  color: #4ecdc4;
+}
+
+.length-cell {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.date-cell {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.85rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .leaderboard {
+    min-width: auto;
+    max-width: none;
+  }
+
+  .leaderboard-table {
+    font-size: 0.8rem;
+  }
+
+  .leaderboard-table th,
+  .leaderboard-table td {
+    padding: 0.5rem;
+  }
+
+  .my-rank-position {
+    font-size: 1.2rem;
+  }
+}

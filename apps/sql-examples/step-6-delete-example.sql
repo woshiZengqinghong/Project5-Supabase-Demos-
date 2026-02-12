@@ -1,0 +1,11 @@
+-- Step 6: DELETE example
+-- Example: Delete orders older than 2 days to clean up old data
+DELETE FROM orders WHERE placed_at < now() - interval '2 days';
+-- Expected Output:
+-- Before (filtered for affected rows):
+-- | id | status    | placed_at           |
+-- |  3 | shipped   | 2025-10-13 ...     |  <-- will be deleted
+--
+-- After:
+-- No such rows remain. SELECT * FROM orders WHERE placed_at < now()-interval '2 days' yields zero rows.
+-- Other rows in orders table are unaffected.
