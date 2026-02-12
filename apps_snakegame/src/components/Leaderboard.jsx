@@ -9,6 +9,7 @@ const Leaderboard = ({ user, refreshTrigger }) => {
 
   useEffect(() => {
     fetchLeaderboard();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [refreshTrigger]);
 
   const fetchLeaderboard = async () => {
